@@ -35,7 +35,7 @@ POST _snapshot/backups/movie_backup/_restore
 }
 GET movies_restored_1
 ```
-#### 3.4	On ekcluster02, mount the snapshot movie_backup as movie_snapshot and ensure this query returns a hit.
+#### 4.4	On ekcluster02, mount the snapshot movie_backup as movie_snapshot and ensure this query returns a hit.
 #### GET movie_snapshot/_search{"query": {"match": {"movie-name": "Horrible Bosses"}}}
 ```
 POST _snapshot/backups/movie_backup/_mount?wait_for_completion=true
