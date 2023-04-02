@@ -72,13 +72,13 @@ PUT _ilm/policy/ques
             "priority": 100
           },
           "rollover": {
-            "max_age": "1d",
+            "max_age": "2m",
             "max_primary_shard_size": "10gb"
           }
         }
       },
       "cold": {
-        "min_age": "2d",
+        "min_age": "10m",
         "actions": {
           "set_priority": {
             "priority": 0
@@ -86,7 +86,7 @@ PUT _ilm/policy/ques
         }
       },
       "delete": {
-        "min_age": "15d",
+        "min_age": "18m",
         "actions": {
           "delete": {}
         }
