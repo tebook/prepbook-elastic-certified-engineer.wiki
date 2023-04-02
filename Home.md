@@ -29,7 +29,7 @@ PUT _index_template/demologs
   "index_patterns": [
     "demologs"
     ],
-    "priority": 502,
+    "priority": 501,
     "data_stream": {},
     "template": {
        "settings": {
@@ -163,7 +163,11 @@ PUT movies-updated
     }
   }
 }
- 
+```
+Create pipeline from the Kibana GUI
+
+![image](https://user-images.githubusercontent.com/99671188/229367681-394bd6ae-ef5c-4b69-86a8-84ffa193a140.png)
+```
 POST _reindex
 {
   "source": {
